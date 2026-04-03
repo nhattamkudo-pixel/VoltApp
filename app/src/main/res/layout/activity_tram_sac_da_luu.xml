@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F1722">
+
+    <RelativeLayout
+        android:id="@+id/TOP_BAR_DA_LUU"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/BTN_BACK_DA_LUU"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_centerVertical="true"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="@color/white" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginEnd="8dp"
+                android:src="@android:drawable/ic_menu_save"
+                app:tint="@color/XANH_NEON" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trạm sạc đã lưu"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@android:drawable/ic_menu_search"
+            app:tint="#808080" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/BOTTOM_NAV"
+        android:layout_below="@id/TOP_BAR_DA_LUU">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_otp_box"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Trạm sạc số 1" android:textColor="@color/white" android:textSize="22sp" android:textStyle="bold" />
+                    <ImageView android:layout_width="40dp" android:layout_height="40dp" android:layout_alignParentEnd="true" android:background="@drawable/bg_otp_box" android:backgroundTint="@color/XANH_NEON" android:padding="10dp" android:src="@android:drawable/ic_menu_directions" app:tint="@color/white" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:text="Số x, Đường A, phường B, TP C" android:textColor="#A0A0A0" android:textSize="14sp" />
+                </RelativeLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4.3 ★★★★★" android:textColor="#FFC107" android:textSize="12sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="(107 reviews)" android:textColor="#808080" android:textSize="12sp" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@color/XANH_NEON" android:paddingHorizontal="12dp" android:paddingVertical="4dp" android:text="Có sẵn" android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:text="📍 1.3 Km" android:textColor="#D0D0D0" android:textSize="14sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:text="🚗 4 phút" android:textColor="#D0D0D0" android:textSize="14sp" />
+                </LinearLayout>
+
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="#1A202C" android:padding="8dp" android:gravity="center_vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔌 🔋 ⚡ ⚙️" android:textColor="#A0A0A0" android:textSize="16sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:text="6 chuẩn sạc >" android:textColor="@color/XANH_NEON" android:textSize="12sp" />
+                </RelativeLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal" android:weightSum="2">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/BTN_XEM_TRAM_2"
+                        android:layout_width="0dp" android:layout_height="50dp" android:layout_marginEnd="8dp" android:layout_weight="1"
+                        android:text="Xem" android:textColor="#808080" android:backgroundTint="@color/DEN_NEN" app:strokeColor="#808080" app:strokeWidth="1dp" app:cornerRadius="25dp"/>
+                    <com.google.android.material.button.MaterialButton
+                        android:layout_width="0dp" android:layout_height="50dp" android:layout_marginStart="8dp" android:layout_weight="1"
+                        android:text="Lưu" android:textColor="@color/XANH_NEON" android:backgroundTint="@color/DEN_NEN" app:strokeColor="@color/XANH_NEON" app:strokeWidth="1dp" app:cornerRadius="25dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_otp_box"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Trạm sạc số 2" android:textColor="@color/white" android:textSize="22sp" android:textStyle="bold" />
+                    <ImageView android:layout_width="40dp" android:layout_height="40dp" android:layout_alignParentEnd="true" android:background="@drawable/bg_otp_box" android:backgroundTint="@color/XANH_NEON" android:padding="10dp" android:src="@android:drawable/ic_menu_directions" app:tint="@color/white" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:text="Số x, Đường A, phường B, TP C" android:textColor="#A0A0A0" android:textSize="14sp" />
+                </RelativeLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4.3 ★★★★★" android:textColor="#FFC107" android:textSize="12sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="(107 reviews)" android:textColor="#808080" android:textSize="12sp" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="#FF4D4D" android:paddingHorizontal="12dp" android:paddingVertical="4dp" android:text="Đầy" android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:text="📍 1.9 Km" android:textColor="#D0D0D0" android:textSize="14sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:text="🚗 7 phút" android:textColor="#D0D0D0" android:textSize="14sp" />
+                </LinearLayout>
+
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="#1A202C" android:padding="8dp" android:gravity="center_vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔌 🔋 ⚡" android:textColor="#A0A0A0" android:textSize="16sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:text="3 chuẩn sạc >" android:textColor="@color/XANH_NEON" android:textSize="12sp" />
+                </RelativeLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal" android:weightSum="2">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/BTN_XEM_TRAM_1"
+                        android:layout_width="0dp" android:layout_height="50dp" android:layout_marginEnd="8dp" android:layout_weight="1"
+                        android:text="Xem" android:textColor="#808080" android:backgroundTint="@color/DEN_NEN" app:strokeColor="#808080" app:strokeWidth="1dp" app:cornerRadius="25dp"/>
+                    <com.google.android.material.button.MaterialButton
+                        android:layout_width="0dp" android:layout_height="50dp" android:layout_marginStart="8dp" android:layout_weight="1"
+                        android:text="Lưu" android:textColor="@color/XANH_NEON" android:backgroundTint="@color/DEN_NEN" app:strokeColor="@color/XANH_NEON" app:strokeWidth="1dp" app:cornerRadius="25dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/BOTTOM_NAV"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:layout_alignParentBottom="true"
+        android:background="#0F1722"
+        android:elevation="15dp"
+        android:orientation="horizontal"
+        android:weightSum="5">
+
+        <TextView android:id="@+id/TAB_TRANG_CHU" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="Trang chủ" android:textColor="#808080" android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="Đã lưu" android:textColor="@color/XANH_NEON" android:gravity="center" android:textStyle="bold" />
+        <ImageView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:src="@drawable/scan" android:padding="10dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="Giao dịch" android:textColor="#808080" android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="Tài khoản" android:textColor="#808080" android:gravity="center" />
+    </LinearLayout>
+
+</RelativeLayout>
